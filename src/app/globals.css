@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #003629;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1B4D3E;
+  --color-light-on-primary-container: #E2F4EC;
+  --color-light-secondary: #97472E;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFEDE8;
+  --color-light-on-secondary-container: #772F18;
+  --color-light-success: #14532D;
+  --color-light-on-success: #FFFFFF;
+  --color-light-success-container: #DCFCE7;
+  --color-light-on-success-container: #052E16;
+  --color-light-warning: #92400E;
+  --color-light-on-warning: #FFFFFF;
+  --color-light-warning-container: #FEF3C7;
+  --color-light-on-warning-container: #451A03;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FAF9F6;
+  --color-light-on-background: #1A1C1A;
+  --color-light-surface: #FAF9F6;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-low: #F4F3F0;
+  --color-light-surface-container: #EFEEEB;
+  --color-light-surface-container-high: #E9E8E5;
+  --color-light-on-surface: #1A1C1A;
+  --color-light-surface-variant: #DCE5DF;
+  --color-light-on-surface-variant: #404945;
+  --color-light-outline: #707974;
+  --color-light-outline-variant: #C0C9C3;
+
+  --font-headline: "Newsreader", Georgia, serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+}
+
+body {
+  background-color: var(--color-light-surface);
+  color: var(--color-light-on-surface);
+  font-family: var(--font-body);
+}
