@@ -40,7 +40,10 @@ let cachedConfig: AppConfig | null = null;
 export function getConfig(): AppConfig {
   if (cachedConfig) return cachedConfig;
 
-  const isBuildPhase = process.env.NEXT_PHASE === "phase-production-build";
+  const isBuildPhase =
+    process.env.NEXT_PHASE === "phase-production-build" ||
+    process.env.npm_lifecycle_event === "build" ||
+    process.env.VERCEL_ENV === undefined && process.env.CI === "1" && !process.env.DATABASE_URL;
   const resolvedApiKey =
     process.env.GROK_API_KEY?.trim() ||
     process.env.XAI_API_KEY?.trim() ||
